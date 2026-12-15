@@ -1,16 +1,42 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**mmu067291/mmu067291** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 木木
 
-Here are some ideas to get you started:
+**把想法变成一些看得见的东西。**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+## 关于
+
+喜欢把复杂的事情整理清楚，也喜欢把零散的想法慢慢做成可以使用的东西。
+
+这里记录一些项目、尝试和日常积累。
+
+## 最近在做
+
+- 整理个人项目
+- 记录学习与实践
+- 打磨一些小工具
+- 保持好奇，持续更新
+
+## 项目角落
+
+> 每一个小项目，都是一次新的尝试。
+
+这里会放置正在进行、已经完成，或者值得再次整理的项目。
+
+## 随手记
+
+- 先做出来，再慢慢变好
+- 保持简单，也保持耐心
+- 让每次提交都有一点点进步
+
+---
+
+<div align="center">
+
+谢谢你来到这里 · 木木
+
+</div>
